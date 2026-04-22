@@ -1,8 +1,8 @@
 extends CharacterBody2D
 
 
-const SPEED = 300.0 / 1.5
-const JUMP_VELOCITY = -400.0 / 1.5
+const SPEED = 130
+const JUMP_VELOCITY = -250
 
 
 func _physics_process(delta: float) -> void:
